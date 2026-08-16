@@ -1,0 +1,76 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+shareA `.gitignore` file ensures that temporary files, local settings, compiled code, and virtual environments aren't uploaded to your GitHub repository.
+
+Here is a standard `.gitignore` tailored for Python projects that use FFmpeg, PyInstaller, or IDEs like VS Code and PyCharm.
+
+---
+
+### Suggested `.gitignore` File
+
+```gitignore
+# Python / Compiled Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.elc
+
+# Virtual Environments
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# Distribution / Packaging / PyInstaller
+build/
+dist/
+*.manifest
+*.spec
+*.exe
+
+# IDE & Editor Settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+
+# FFmpeg Executables & Logs (Keep local bin/executables out of Git)
+ffmpeg.exe
+ffprobe.exe
+ffplay.exe
+*.log
+
+# Media / Sample Inputs & Outputs (Prevent uploading heavy video files)
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.wmv
+*.m4v
+*.ts
+*.flv
+*.webm
