@@ -59,7 +59,7 @@ Select the USB tab to browse and preview your content.
 
 Purpose & Legal Notice
 Intended Use
-This application is created to assist independent video creators, filmmakers, educators, animators, and editors in previewing their original works, edits, and portfolio projects directly on PlayStation 5 hardware.
+This application helps independent video creators, filmmakers, educators, animators, and editors preview their original works, edits, and portfolio projects directly on PlayStation 5 hardware.
 
 Copyright & Anti-Piracy Statement
 This application is strictly not intended to support copyright infringement or piracy. Unauthorized reproduction, distribution, or encoding of copyrighted motion pictures, broadcasts, or third-party media without express permission from the copyright holder is illegal under federal and international laws.
@@ -67,3 +67,10 @@ This application is strictly not intended to support copyright infringement or p
 In the United States, criminal copyright infringement (17 U.S.C. § 506 and 18 U.S.C. § 2319) carries severe criminal penalties, including fines of up to $250,000 per offense and up to 5 years in federal prison.
 
 Please respect creators and copyright laws by only encoding media you own or have explicit rights to preview.
+
+<!-- Dynamic GitHub Release Badge -->
+[![Latest Release](https://img.shields.io/github/v/release/Nathan398/ps5-video-converter?style=flat-square&color=blue)](https://github.com/Nathan398/ps5-video-converter/releases/latest)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+[📥 **Download Latest Windows Executable (.exe)**](https://github.com/Nathan398/ps5-video-converter/releases/latest)
+[⬇️ **Download PS5VideoConverter.exe (v1.0.0)**](https://github.com/Nathan398/ps5-video-converter/releases/download/v1.0.0/PS5VideoConverter.exe)
